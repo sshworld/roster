@@ -1,8 +1,8 @@
 # Benchmark — wshobson/agents
 
 - **Repo**: [wshobson/agents](https://github.com/wshobson/agents)
-- **Pinned SHA**: `51b9ae3ac68d9c236549a9b57f5dca7e6c0c168c`
-- **Generated**: 2026-11-23
+- **Pinned SHA**: `c96b5f6552dba32e4492307493ee613581430715`
+- **Generated**: 2026-11-30
 
 ## Summary
 
@@ -36,8 +36,8 @@
 
 ```sh
 npm run build
-node dist/cli.js audit --repo wshobson/agents@51b9ae3ac68d9c236549a9b57f5dca7e6c0c168c --no-fail --top 15 --json
-node dist/cli.js audit --repo wshobson/agents@51b9ae3ac68d9c236549a9b57f5dca7e6c0c168c --no-fail --top 15
+node dist/cli.js audit --repo wshobson/agents@c96b5f6552dba32e4492307493ee613581430715 --no-fail --top 15 --json
+node dist/cli.js audit --repo wshobson/agents@c96b5f6552dba32e4492307493ee613581430715 --no-fail --top 15
 ```
 
 ## CLI output
@@ -45,7 +45,7 @@ node dist/cli.js audit --repo wshobson/agents@51b9ae3ac68d9c236549a9b57f5dca7e6c
 ```
 Roster Audit Report
 Agents scanned: 199
-Sources: github:wshobson/agents@51b9ae3ac68d9c236549a9b57f5dca7e6c0c168c
+Sources: github:wshobson/agents@c96b5f6552dba32e4492307493ee613581430715
 
 Top overlapping pairs (15):
   1.000  api-scaffolding-fastapi-pro <-> python-development-fastapi-pro

@@ -1,13 +1,13 @@
 # Benchmark — wshobson/agents
 
 - **Repo**: [wshobson/agents](https://github.com/wshobson/agents)
-- **Pinned SHA**: `c96b5f6552dba32e4492307493ee613581430715`
-- **Generated**: 2026-11-30
+- **Pinned SHA**: `e66c24f24d475dff3d34cc3042038b4003ced44e`
+- **Generated**: 2026-12-07
 
 ## Summary
 
 - Agents scanned: **199**
-- Top overlap pair (of top 15): **api-scaffolding-fastapi-pro <-> python-development-fastapi-pro (1.000)**
+- Top overlap pair (of top 15): **api-scaffolding-backend-architect <-> backend-api-security-backend-architect (1.000)**
 - No-harness agents (no tool restriction / wildcard tools): **187** (94.0% of roster)
 - Roster fixed cost estimate: **~14063 tokens/turn**
 - Total findings: **794**
@@ -16,28 +16,28 @@
 
 | Agent A | Agent B | Similarity |
 | --- | --- | --- |
+| api-scaffolding-backend-architect | backend-api-security-backend-architect | 1.000 |
+| api-scaffolding-backend-architect | backend-development-backend-architect | 1.000 |
+| api-scaffolding-backend-architect | data-engineering-backend-architect | 1.000 |
+| api-scaffolding-backend-architect | database-cloud-optimization-backend-architect | 1.000 |
+| api-scaffolding-backend-architect | multi-platform-apps-backend-architect | 1.000 |
 | api-scaffolding-fastapi-pro | python-development-fastapi-pro | 1.000 |
-| application-performance-observability-engineer | observability-monitoring-observability-engineer | 1.000 |
-| cicd-automation-terraform-specialist | cloud-infrastructure-terraform-specialist | 1.000 |
-| cicd-automation-terraform-specialist | deployment-strategies-terraform-specialist | 1.000 |
-| cloud-infrastructure-terraform-specialist | deployment-strategies-terraform-specialist | 1.000 |
-| code-refactoring-legacy-modernizer | dependency-management-legacy-modernizer | 1.000 |
-| code-refactoring-legacy-modernizer | framework-migration-legacy-modernizer | 1.000 |
-| dependency-management-legacy-modernizer | framework-migration-legacy-modernizer | 1.000 |
-| distributed-debugging-error-detective | error-debugging-error-detective | 1.000 |
-| distributed-debugging-error-detective | error-diagnostics-error-detective | 1.000 |
-| error-debugging-error-detective | error-diagnostics-error-detective | 1.000 |
-| frontend-mobile-development-mobile-developer | multi-platform-apps-mobile-developer | 1.000 |
-| api-scaffolding-graphql-architect | backend-development-graphql-architect | 1.000 |
-| api-testing-observability-api-documenter | documentation-generation-api-documenter | 1.000 |
-| application-performance-frontend-developer | frontend-mobile-development-frontend-developer | 1.000 |
+| backend-api-security-backend-architect | backend-development-backend-architect | 1.000 |
+| backend-api-security-backend-architect | data-engineering-backend-architect | 1.000 |
+| backend-api-security-backend-architect | database-cloud-optimization-backend-architect | 1.000 |
+| backend-api-security-backend-architect | multi-platform-apps-backend-architect | 1.000 |
+| backend-development-backend-architect | data-engineering-backend-architect | 1.000 |
+| backend-development-backend-architect | database-cloud-optimization-backend-architect | 1.000 |
+| backend-development-backend-architect | multi-platform-apps-backend-architect | 1.000 |
+| cicd-automation-devops-troubleshooter | distributed-debugging-devops-troubleshooter | 1.000 |
+| cicd-automation-devops-troubleshooter | incident-response-devops-troubleshooter | 1.000 |
 
 ## Reproduce
 
 ```sh
 npm run build
-node dist/cli.js audit --repo wshobson/agents@c96b5f6552dba32e4492307493ee613581430715 --no-fail --top 15 --json
-node dist/cli.js audit --repo wshobson/agents@c96b5f6552dba32e4492307493ee613581430715 --no-fail --top 15
+node dist/cli.js audit --repo wshobson/agents@e66c24f24d475dff3d34cc3042038b4003ced44e --no-fail --top 15 --json
+node dist/cli.js audit --repo wshobson/agents@e66c24f24d475dff3d34cc3042038b4003ced44e --no-fail --top 15
 ```
 
 ## CLI output
@@ -45,24 +45,24 @@ node dist/cli.js audit --repo wshobson/agents@c96b5f6552dba32e4492307493ee613581
 ```
 Roster Audit Report
 Agents scanned: 199
-Sources: github:wshobson/agents@c96b5f6552dba32e4492307493ee613581430715
+Sources: github:wshobson/agents@e66c24f24d475dff3d34cc3042038b4003ced44e
 
 Top overlapping pairs (15):
+  1.000  api-scaffolding-backend-architect <-> backend-api-security-backend-architect
+  1.000  api-scaffolding-backend-architect <-> backend-development-backend-architect
+  1.000  api-scaffolding-backend-architect <-> data-engineering-backend-architect
+  1.000  api-scaffolding-backend-architect <-> database-cloud-optimization-backend-architect
+  1.000  api-scaffolding-backend-architect <-> multi-platform-apps-backend-architect
   1.000  api-scaffolding-fastapi-pro <-> python-development-fastapi-pro
-  1.000  application-performance-observability-engineer <-> observability-monitoring-observability-engineer
-  1.000  cicd-automation-terraform-specialist <-> cloud-infrastructure-terraform-specialist
-  1.000  cicd-automation-terraform-specialist <-> deployment-strategies-terraform-specialist
-  1.000  cloud-infrastructure-terraform-specialist <-> deployment-strategies-terraform-specialist
-  1.000  code-refactoring-legacy-modernizer <-> dependency-management-legacy-modernizer
-  1.000  code-refactoring-legacy-modernizer <-> framework-migration-legacy-modernizer
-  1.000  dependency-management-legacy-modernizer <-> framework-migration-legacy-modernizer
-  1.000  distributed-debugging-error-detective <-> error-debugging-error-detective
-  1.000  distributed-debugging-error-detective <-> error-diagnostics-error-detective
-  1.000  error-debugging-error-detective <-> error-diagnostics-error-detective
-  1.000  frontend-mobile-development-mobile-developer <-> multi-platform-apps-mobile-developer
-  1.000  api-scaffolding-graphql-architect <-> backend-development-graphql-architect
-  1.000  api-testing-observability-api-documenter <-> documentation-generation-api-documenter
-  1.000  application-performance-frontend-developer <-> frontend-mobile-development-frontend-developer
+  1.000  backend-api-security-backend-architect <-> backend-development-backend-architect
+  1.000  backend-api-security-backend-architect <-> data-engineering-backend-architect
+  1.000  backend-api-security-backend-architect <-> database-cloud-optimization-backend-architect
+  1.000  backend-api-security-backend-architect <-> multi-platform-apps-backend-architect
+  1.000  backend-development-backend-architect <-> data-engineering-backend-architect
+  1.000  backend-development-backend-architect <-> database-cloud-optimization-backend-architect
+  1.000  backend-development-backend-architect <-> multi-platform-apps-backend-architect
+  1.000  cicd-automation-devops-troubleshooter <-> distributed-debugging-devops-troubleshooter
+  1.000  cicd-automation-devops-troubleshooter <-> incident-response-devops-troubleshooter
 
 Findings: 794 total (0 critical, 187 warning)
 ```

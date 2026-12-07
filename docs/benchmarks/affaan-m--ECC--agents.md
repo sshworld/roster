@@ -2,7 +2,7 @@
 
 - **Repo**: [affaan-m/ECC:agents](https://github.com/affaan-m/ECC)
 - **Pinned SHA**: `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`
-- **Generated**: 2026-11-30
+- **Generated**: 2026-12-07
 
 ## Summary
 

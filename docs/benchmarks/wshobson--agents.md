@@ -1,8 +1,8 @@
 # Benchmark — wshobson/agents
 
 - **Repo**: [wshobson/agents](https://github.com/wshobson/agents)
-- **Pinned SHA**: `e66c24f24d475dff3d34cc3042038b4003ced44e`
-- **Generated**: 2026-12-07
+- **Pinned SHA**: `36715e2bc3094d584612ec4cf91d290bfb526ac8`
+- **Generated**: 2026-12-14
 
 ## Summary
 
@@ -36,8 +36,8 @@
 
 ```sh
 npm run build
-node dist/cli.js audit --repo wshobson/agents@e66c24f24d475dff3d34cc3042038b4003ced44e --no-fail --top 15 --json
-node dist/cli.js audit --repo wshobson/agents@e66c24f24d475dff3d34cc3042038b4003ced44e --no-fail --top 15
+node dist/cli.js audit --repo wshobson/agents@36715e2bc3094d584612ec4cf91d290bfb526ac8 --no-fail --top 15 --json
+node dist/cli.js audit --repo wshobson/agents@36715e2bc3094d584612ec4cf91d290bfb526ac8 --no-fail --top 15
 ```
 
 ## CLI output
@@ -45,7 +45,7 @@ node dist/cli.js audit --repo wshobson/agents@e66c24f24d475dff3d34cc3042038b4003
 ```
 Roster Audit Report
 Agents scanned: 199
-Sources: github:wshobson/agents@e66c24f24d475dff3d34cc3042038b4003ced44e
+Sources: github:wshobson/agents@36715e2bc3094d584612ec4cf91d290bfb526ac8
 
 Top overlapping pairs (15):
   1.000  api-scaffolding-backend-architect <-> backend-api-security-backend-architect

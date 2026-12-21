@@ -1,8 +1,8 @@
 # Benchmark — affaan-m/ECC:agents
 
 - **Repo**: [affaan-m/ECC:agents](https://github.com/affaan-m/ECC)
-- **Pinned SHA**: `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`
-- **Generated**: 2026-12-14
+- **Pinned SHA**: `58749dcbb288910eafe63fe521fe4180beb05596`
+- **Generated**: 2026-12-21
 
 ## Summary
 
@@ -17,27 +17,27 @@
 | Agent A | Agent B | Similarity |
 | --- | --- | --- |
 | swift-build-resolver | swift-reviewer | 0.732 |
-| react-build-resolver | react-reviewer | 0.683 |
-| java-build-resolver | java-reviewer | 0.646 |
-| go-build-resolver | go-reviewer | 0.627 |
+| react-build-resolver | react-reviewer | 0.675 |
+| java-build-resolver | java-reviewer | 0.647 |
+| go-build-resolver | go-reviewer | 0.628 |
 | csharp-reviewer | fsharp-reviewer | 0.611 |
-| react-reviewer | typescript-reviewer | 0.575 |
+| react-reviewer | typescript-reviewer | 0.576 |
 | rust-build-resolver | rust-reviewer | 0.535 |
-| opensource-forker | opensource-sanitizer | 0.515 |
-| code-reviewer | typescript-reviewer | 0.511 |
-| gan-evaluator | gan-generator | 0.508 |
-| django-build-resolver | django-reviewer | 0.496 |
-| django-reviewer | python-reviewer | 0.440 |
+| opensource-forker | opensource-sanitizer | 0.517 |
+| code-reviewer | typescript-reviewer | 0.514 |
+| gan-evaluator | gan-generator | 0.509 |
+| django-build-resolver | django-reviewer | 0.497 |
+| django-reviewer | python-reviewer | 0.441 |
+| homelab-architect | network-architect | 0.441 |
 | build-error-resolver | cpp-build-resolver | 0.440 |
-| homelab-architect | network-architect | 0.439 |
-| fsharp-reviewer | python-reviewer | 0.428 |
+| csharp-reviewer | python-reviewer | 0.428 |
 
 ## Reproduce
 
 ```sh
 npm run build
-node dist/cli.js audit --repo affaan-m/ECC@4adeee6732a12d1540f49a4d50a38ce8c97f9a53:agents --no-fail --top 15 --json
-node dist/cli.js audit --repo affaan-m/ECC@4adeee6732a12d1540f49a4d50a38ce8c97f9a53:agents --no-fail --top 15
+node dist/cli.js audit --repo affaan-m/ECC@58749dcbb288910eafe63fe521fe4180beb05596:agents --no-fail --top 15 --json
+node dist/cli.js audit --repo affaan-m/ECC@58749dcbb288910eafe63fe521fe4180beb05596:agents --no-fail --top 15
 ```
 
 ## CLI output
@@ -45,24 +45,24 @@ node dist/cli.js audit --repo affaan-m/ECC@4adeee6732a12d1540f49a4d50a38ce8c97f9
 ```
 Roster Audit Report
 Agents scanned: 72
-Sources: github:affaan-m/ECC@4adeee6732a12d1540f49a4d50a38ce8c97f9a53:agents
+Sources: github:affaan-m/ECC@58749dcbb288910eafe63fe521fe4180beb05596:agents
 
 Top overlapping pairs (15):
   0.732  swift-build-resolver <-> swift-reviewer
-  0.683  react-build-resolver <-> react-reviewer
-  0.646  java-build-resolver <-> java-reviewer
-  0.627  go-build-resolver <-> go-reviewer
+  0.675  react-build-resolver <-> react-reviewer
+  0.647  java-build-resolver <-> java-reviewer
+  0.628  go-build-resolver <-> go-reviewer
   0.611  csharp-reviewer <-> fsharp-reviewer
-  0.575  react-reviewer <-> typescript-reviewer
+  0.576  react-reviewer <-> typescript-reviewer
   0.535  rust-build-resolver <-> rust-reviewer
-  0.515  opensource-forker <-> opensource-sanitizer
-  0.511  code-reviewer <-> typescript-reviewer
-  0.508  gan-evaluator <-> gan-generator
-  0.496  django-build-resolver <-> django-reviewer
-  0.440  django-reviewer <-> python-reviewer
+  0.517  opensource-forker <-> opensource-sanitizer
+  0.514  code-reviewer <-> typescript-reviewer
+  0.509  gan-evaluator <-> gan-generator
+  0.497  django-build-resolver <-> django-reviewer
+  0.441  django-reviewer <-> python-reviewer
+  0.441  homelab-architect <-> network-architect
   0.440  build-error-resolver <-> cpp-build-resolver
-  0.439  homelab-architect <-> network-architect
-  0.428  fsharp-reviewer <-> python-reviewer
+  0.428  csharp-reviewer <-> python-reviewer
 
 Findings: 209 total (0 critical, 0 warning)
 ```

@@ -1,29 +1,29 @@
 # Benchmark — msitarzewski/agency-agents
 
 - **Repo**: [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
-- **Pinned SHA**: `dca2ec4dfad654e7e0b355786aa79566ecdeb7d1`
-- **Generated**: 2026-12-21
+- **Pinned SHA**: `fd23acfd643df79c208da537d94a2ba7afc1fe6a`
+- **Generated**: 2026-12-28
 
 ## Summary
 
-- Agents scanned: **284**
-- Top overlap pair (of top 15): **Backend Architect (github:msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1) <-> Backend Architect (github:msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1) (0.871)**
-- No-harness agents (no tool restriction / wildcard tools): **267** (94.0% of roster)
-- Roster fixed cost estimate: **~15777 tokens/turn**
-- Total findings: **1134**
+- Agents scanned: **285**
+- Top overlap pair (of top 15): **Backend Architect (github:msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a) <-> Backend Architect (github:msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a) (0.871)**
+- No-harness agents (no tool restriction / wildcard tools): **268** (94.0% of roster)
+- Roster fixed cost estimate: **~15831 tokens/turn**
+- Total findings: **1138**
 
 ## Top 15 overlapping pairs
 
 | Agent A | Agent B | Similarity |
 | --- | --- | --- |
-| Backend Architect (github:msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1) | Backend Architect (github:msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1) | 0.871 |
+| Backend Architect (github:msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a) | Backend Architect (github:msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a) | 0.871 |
 | Evidence Collector | Reality Checker | 0.791 |
 | Drupal Shopping Cart Engineer | WordPress Shopping Cart Engineer | 0.676 |
 | Section 508 Accessibility Specialist | Accessibility Auditor | 0.661 |
 | Drupal Performance Engineer | WordPress Performance Engineer | 0.647 |
 | Global Podcast Strategist | Podcast Strategist | 0.610 |
-| Clinical Evidence Agent | Healthcare Innovation Strategist | 0.606 |
-| Account Strategist | Customer Success Manager | 0.604 |
+| Clinical Evidence Agent | Healthcare Innovation Strategist | 0.607 |
+| Account Strategist | Customer Success Manager | 0.603 |
 | Deal Strategist | Sales Engineer | 0.595 |
 | Discovery Coach | Sales Engineer | 0.589 |
 | Deal Strategist | Discovery Coach | 0.588 |
@@ -36,26 +36,26 @@
 
 ```sh
 npm run build
-node dist/cli.js audit --repo msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1 --no-fail --top 15 --json
-node dist/cli.js audit --repo msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1 --no-fail --top 15
+node dist/cli.js audit --repo msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a --no-fail --top 15 --json
+node dist/cli.js audit --repo msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a --no-fail --top 15
 ```
 
 ## CLI output
 
 ```
 Roster Audit Report
-Agents scanned: 284
-Sources: github:msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1
+Agents scanned: 285
+Sources: github:msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a
 
 Top overlapping pairs (15):
-  0.871  Backend Architect (github:msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1) <-> Backend Architect (github:msitarzewski/agency-agents@dca2ec4dfad654e7e0b355786aa79566ecdeb7d1)
+  0.871  Backend Architect (github:msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a) <-> Backend Architect (github:msitarzewski/agency-agents@fd23acfd643df79c208da537d94a2ba7afc1fe6a)
   0.791  Evidence Collector <-> Reality Checker
   0.676  Drupal Shopping Cart Engineer <-> WordPress Shopping Cart Engineer
   0.661  Section 508 Accessibility Specialist <-> Accessibility Auditor
   0.647  Drupal Performance Engineer <-> WordPress Performance Engineer
   0.610  Global Podcast Strategist <-> Podcast Strategist
-  0.606  Clinical Evidence Agent <-> Healthcare Innovation Strategist
-  0.604  Account Strategist <-> Customer Success Manager
+  0.607  Clinical Evidence Agent <-> Healthcare Innovation Strategist
+  0.603  Account Strategist <-> Customer Success Manager
   0.595  Deal Strategist <-> Sales Engineer
   0.589  Discovery Coach <-> Sales Engineer
   0.588  Deal Strategist <-> Discovery Coach
@@ -64,6 +64,6 @@ Top overlapping pairs (15):
   0.549  Instagram Curator <-> Xiaohongshu Specialist
   0.533  Outbound Strategist <-> Sales Outreach
 
-Findings: 1134 total (0 critical, 267 warning)
+Findings: 1138 total (0 critical, 268 warning)
 ```
 

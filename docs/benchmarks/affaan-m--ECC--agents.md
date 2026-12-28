@@ -1,8 +1,8 @@
 # Benchmark — affaan-m/ECC:agents
 
 - **Repo**: [affaan-m/ECC:agents](https://github.com/affaan-m/ECC)
-- **Pinned SHA**: `58749dcbb288910eafe63fe521fe4180beb05596`
-- **Generated**: 2026-12-21
+- **Pinned SHA**: `88e768f5966094ce7ee163d205ce61c0a566ae31`
+- **Generated**: 2026-12-28
 
 ## Summary
 
@@ -36,8 +36,8 @@
 
 ```sh
 npm run build
-node dist/cli.js audit --repo affaan-m/ECC@58749dcbb288910eafe63fe521fe4180beb05596:agents --no-fail --top 15 --json
-node dist/cli.js audit --repo affaan-m/ECC@58749dcbb288910eafe63fe521fe4180beb05596:agents --no-fail --top 15
+node dist/cli.js audit --repo affaan-m/ECC@88e768f5966094ce7ee163d205ce61c0a566ae31:agents --no-fail --top 15 --json
+node dist/cli.js audit --repo affaan-m/ECC@88e768f5966094ce7ee163d205ce61c0a566ae31:agents --no-fail --top 15
 ```
 
 ## CLI output
@@ -45,7 +45,7 @@ node dist/cli.js audit --repo affaan-m/ECC@58749dcbb288910eafe63fe521fe4180beb05
 ```
 Roster Audit Report
 Agents scanned: 72
-Sources: github:affaan-m/ECC@58749dcbb288910eafe63fe521fe4180beb05596:agents
+Sources: github:affaan-m/ECC@88e768f5966094ce7ee163d205ce61c0a566ae31:agents
 
 Top overlapping pairs (15):
   0.732  swift-build-resolver <-> swift-reviewer
